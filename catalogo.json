@@ -1,0 +1,146 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [
+    {
+      "repositorio": "Teoria-do-Direito---BR",
+      "subarea": "Teoria do Direito",
+      "codigo": "6.01.01.00-8",
+      "especialidades": [
+        {
+          "nome": "Teoria Geral do Direito",
+          "codigo": "6.01.01.01-6"
+        },
+        {
+          "nome": "Teoria Geral do Processo",
+          "codigo": "6.01.01.02-4"
+        },
+        {
+          "nome": "Teoria do Estado",
+          "codigo": "6.01.01.03-2"
+        },
+        {
+          "nome": "História do Direito",
+          "codigo": "6.01.01.04-0"
+        },
+        {
+          "nome": "Filosofia do Direito",
+          "codigo": "6.01.01.05-9"
+        },
+        {
+          "nome": "Lógica Jurídica",
+          "codigo": "6.01.01.06-7"
+        },
+        {
+          "nome": "Sociologia Jurídica",
+          "codigo": "6.01.01.07-5"
+        },
+        {
+          "nome": "Antropologia Jurídica",
+          "codigo": "6.01.01.08-3"
+        }
+      ]
+    }
+  ],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito Processual Civil",
+      "grupo": null,
+      "assunto": "Teoria Geral do Processo",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Filosofia do Direito",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Sociologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Teoria Geral do Direito",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Hermenêutica Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "História do Direito e Direito Romano",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Antropologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Psicologia Jurídica",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Medicina Legal",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Análise Econômica do Direito (Law and Economics)",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Jurimetria e Legal Analytics",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Legal Design e Visual Law",
+      "repositorio": "Teoria-do-Direito---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Propedêutica, Fundamentos e Ciências Auxiliares do Direito",
+      "assunto": "Ética Profissional e Estatuto da Advocacia",
+      "repositorio": "Teoria-do-Direito---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html",
+      "sha256": "e2aa961baf8e36b8583c7b0a2b41b57b36f3ec02091ddbed571e4c41adbefca6",
+      "original_no_zip": "e2aa961baf8e36b8583c7b0a2b41b57b36f3ec02091ddbed571e4c41adbefca6.html",
+      "coleta": "2026-12-03T12:20:28.091210+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
