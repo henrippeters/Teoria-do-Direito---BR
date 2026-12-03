@@ -1,0 +1,36 @@
+name: Conferir fontes oficiais cadastradas
+on:
+  schedule:
+    - cron: '7 8 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['fontes-adicionais.json', 'coleta/conferir_fontes.py', '.github/workflows/fontes.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fontes-documentais
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Obter a coleção
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+      - name: Conferir fontes individuais
+        run: python3 coleta/conferir_fontes.py
+      - name: Publicar versões coletadas e pendências
+        if: ${{ !cancelled() && hashFiles('acompanhamento/ultima-execucao.json') != '' }}
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add acompanhamento
+          if ! git diff --cached --quiet; then
+            git commit -m "Registrar conferência por fonte e preservar versões oficiais"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
