@@ -1,6 +1,11 @@
 {
-  "data": "2026-12-19",
+  "data": "2026-12-20",
   "fontes_previstas": 1,
-  "conferidas": 1,
-  "pendencias": []
+  "conferidas": 0,
+  "pendencias": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html",
+      "erro": "<urlopen error timed out>"
+    }
+  ]
 }
